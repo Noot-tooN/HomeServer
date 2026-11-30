@@ -65,6 +65,15 @@ firewall options, without custom commands or socket activation.
 If Tailscale access is unavailable, recovery requires the local console;
 there is no direct LAN SSH fallback.
 
+### Local desktop
+
+Log in as `nirdala` at the PC's text console and run `niri-session`.
+Niri starts Noctalia with its default appearance. Use the Windows/Super key
+with **Space** for the app launcher, **Enter** for Kitty, **S** for the control
+center, or **Shift+,** for Noctalia settings. **Super+Shift+/** lists the
+shortcuts. **Super+Shift+E** opens the exit prompt and returns you to the
+console after confirmation.
+
 ### Interactive shell
 
 The `nirdala` account uses fish directly as its login shell. Home Manager

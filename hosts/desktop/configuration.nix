@@ -106,6 +106,14 @@
 
   programs.fish.enable = true;
 
+  # Start the Wayland desktop on demand from a local console.
+  programs.niri.enable = true;
+  hardware.graphics.enable = true;
+  services.pipewire = {
+    enable = true;
+    pulse.enable = true;
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.nirdala = {
     isNormalUser = true;

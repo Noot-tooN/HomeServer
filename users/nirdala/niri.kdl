@@ -1,0 +1,21 @@
+spawn-at-startup "noctalia"
+
+window-rule {
+    match app-id=r"^dev\.noctalia\.Noctalia$"
+    open-floating true
+}
+
+binds {
+    Mod+Return { spawn "kitty"; }
+    Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+S { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
+    Mod+Shift+Comma { spawn "noctalia" "msg" "settings-toggle"; }
+    Mod+O { toggle-overview; }
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-workspace-up; }
+    Mod+Down { focus-workspace-down; }
+    Mod+Q { close-window; }
+    Mod+Shift+Slash { show-hotkey-overlay; }
+    Mod+Shift+E { quit; }
+}

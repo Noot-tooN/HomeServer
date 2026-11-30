@@ -15,7 +15,13 @@
 
   home.packages = with pkgs; [
     ncdu
+    pkgsUnstable.noctalia
   ];
+
+  xdg.configFile."niri/config.kdl".source = pkgs.runCommandLocal "niri-config.kdl" {} ''
+    ${pkgs.niri}/bin/niri validate --config ${./niri.kdl}
+    cp ${./niri.kdl} "$out"
+  '';
 
   programs.kitty = {
     enable = true;
