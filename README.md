@@ -1,5 +1,8 @@
 # HomeServer
 
+This is a headless server. The flake output is named `desktop` even though
+there is no graphical session. Use SSH over Tailscale or the local text console for access.
+
 ## Deployment with comin
 
 Comin polls this repository's `master` branch and deploys
@@ -64,15 +67,6 @@ listed below. SSH is not in that list. This uses ordinary NixOS interface
 firewall options, without custom commands or socket activation.
 If Tailscale access is unavailable, recovery requires the local console;
 there is no direct LAN SSH fallback.
-
-### Local desktop
-
-Log in as `nirdala` at the PC's text console and run `niri-session`.
-Niri starts Noctalia with its default appearance. Use the Windows/Super key
-with **Space** for the app launcher, **Enter** for Kitty, **S** for the control
-center, or **Shift+,** for Noctalia settings. **Super+Shift+/** lists the
-shortcuts. **Super+Shift+E** opens the exit prompt and returns you to the
-console after confirmation.
 
 ### Interactive shell
 
